@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d90edfec0616e64ab39ea44ad977ac3, type: 3}
+  m_Name: KeyboardLayout
+  m_EditorClassIdentifier: 
+  rowData:
+  - Row:
+    - Value: q
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: w
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: e
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: r
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: t
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: y
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: u
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: i
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: o
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: p
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+  - Row:
+    - Value: a
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: s
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: d
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: f
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: g
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: h
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: j
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: k
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: l
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+  - Row:
+    - Value: Shift
+      Type: 2
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: z
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: x
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: c
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: v
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: b
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: n
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: m
+      Type: 0
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
+    - Value: Backspace
+      Type: 1
+      shiftValue: 
+      altValue: 
+      ModifierType: 0
